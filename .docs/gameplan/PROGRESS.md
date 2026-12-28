@@ -3,7 +3,7 @@
 - Game slug: `perfect-block-fit`
 - Output root (absolute): `C:\Work\Game-dev\perfect-block-fit\.docs\gameplan\`
 - Preset: **Standard** (ASM-001; default selection rule — unconfirmed OQ-001)
-- Repository: `https://github.com/WaterWheelSite/perfect-block-fit` (private) — local repo root `C:\Work\Game-dev\perfect-block-fit`
+- Repository: `https://github.com/WaterWheelSite/perfect-block-fit` (public) — local repo root `C:\Work\Game-dev\perfect-block-fit`
 - Mode: **one-go** (user asked for the full design and implementation plan in one run; Checkpoints 1–3 completed in this run, no "continue" waits)
 - Last updated: 2026-12-28 (Gates 1–3/5 complete at design level; Gate 4/6 `HOLD` pending a Unity build)
 

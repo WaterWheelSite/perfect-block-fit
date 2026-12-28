@@ -7,7 +7,7 @@ Profile version: 1.0 (Gate 1) · Date: 2026-12-28
 - Working title: **Perfect Block Fit — The Shape of Home**
 - One-line concept: A 2.5D story-driven shape-reconstruction puzzle adventure in which Patch, a small shape-shifting creature, collects missing geometric pieces, rotates, resizes and combines them, shifts his own form to pass shape gates, and restores living places in a broken world where every missing piece carries a memory.
 - Source material / reference: User brief "Perfect Block Fit — The Shape of Home" (FACT-USER, 2026-12-28). No other source material supplied.
-- Repository: `https://github.com/WaterWheelSite/perfect-block-fit` (private, created 2026-12-28; DEC-003). Output root: `C:\Work\Game-dev\perfect-block-fit\.docs\gameplan\`.
+- Repository: `https://github.com/WaterWheelSite/perfect-block-fit` (public, created 2026-12-28; DEC-003; made public at user request on 2026-12-28). Output root: `C:\Work\Game-dev\perfect-block-fit\.docs\gameplan\`.
 - Profile version: 1.0
 - Status: design complete at Gate 3/5 (2026-12-28); user confirmation of assumed defaults pending (OQ-001..OQ-012); prototype build pending (OQ-016).
 

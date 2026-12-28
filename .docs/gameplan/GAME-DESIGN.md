@@ -4,7 +4,7 @@
 
 - **Game:** Perfect Block Fit — The Shape of Home (slug `perfect-block-fit`)
 - **Output root:** `C:\Work\Game-dev\perfect-block-fit\.docs\gameplan\`
-- **Repository:** `https://github.com/WaterWheelSite/perfect-block-fit` (private; created 2026-12-28)
+- **Repository:** `https://github.com/WaterWheelSite/perfect-block-fit` (public; created 2026-12-28, made public at user request on 2026-12-28)
 - **Preset:** Standard (ASM-001; default rule — user confirmation pending OQ-001)
 - **Mode:** one-go — Gate 1, Gate 2, Gate 3 (Batches A–D), Gate 5, mandatory asset engine and Gate 4/6 assessments completed in one run
 - **Date:** 2026-12-28 · **Status:** design complete at design level; Gate 4 `HOLD — awaiting prototype test results`; Gate 6 `HOLD — verification pending`
