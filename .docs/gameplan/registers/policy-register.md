@@ -1,0 +1,25 @@
+# Policy Register
+
+Schema: `schemas/policy-register.schema.json`.
+Owned by `modules/release-and-legal.md`; every platform-specific rule in the package points here. Sources were registered on 2026-12-28; live policy pages must be re-verified at submission (OQ-014) before any limit is relied on.
+
+| POL ID | Platform | Rule | Source URL | Date checked | Conservative value used | Owner | Next review date |
+|---|---|---|---|---|---|---|---|
+| POL-001 | Android / Google Play | Target API level requirement for new apps and updates (annual change). | https://developer.android.com/google/play/requirements/target-sdk | 2026-12-28 | Build against the latest Google Play-required target API level at project start; verify current platform policy before submission. | Release owner | 2027-03-28 |
+| POL-002 | Android / Google Play | Data safety disclosure: what data is collected/shared, security practices, deletion. | https://support.google.com/googleplay/android-developer/answer/10787469 | 2026-12-28 | Disclose consent-gated analytics only; no data collected before opt-in; no data sold or shared for advertising; verify current platform policy. | Privacy reviewer | 2027-03-28 |
+| POL-003 | Android / Google Play | Families policy if the app targets children or families. | https://support.google.com/googleplay/android-developer/answer/9893335 | 2026-12-28 | Treat as child-directed: no ads, no IAP, no social features, minimal analytics with opt-in, no external links without a parent gate; verify current platform policy. | Privacy reviewer | 2027-03-28 |
+| POL-004 | Android / Google Play | Store listing and graphic asset requirements (icon, feature graphic, screenshots). | https://support.google.com/googleplay/android-developer/answer/9866151 | 2026-12-28 | 512×512 icon, 1024×500 feature graphic, at least 4 landscape phone screenshots; if counts changed, use the larger current requirement; verify current platform policy. | Release owner | 2027-03-28 |
+| POL-005 | iOS / App Store | App Review Guidelines, including kids category and privacy. | https://developer.apple.com/app-store/review/guidelines/ | 2026-12-28 | No ads/IAP, no external links without a parent gate, truthful metadata, no dark patterns; verify current platform policy. | Release owner | 2027-03-28 |
+| POL-006 | iOS / App Store | App Privacy details ("nutrition label") for data collection. | https://developer.apple.com/app-store/app-privacy-details/ | 2026-12-28 | Declare consent-gated analytics only, not linked to identity, not used for tracking; verify current platform policy. | Privacy reviewer | 2027-03-28 |
+| POL-007 | ESRB (North America) | Age-rating categories and content descriptors. | https://www.esrb.org/ratings-guide/ | 2026-12-28 | Target ESRB Everyone (E) with no violence, language, or online interactivity; complete the questionnaire truthfully; verify current platform policy. | Release owner | 2027-03-28 |
+| POL-008 | PEGI (Europe) | Age-rating labels and content descriptors. | https://pegi.info/what-do-the-labels-mean | 2026-12-28 | Target PEGI 3 unless the questionnaire requires higher; no violence, fear, bad language or gambling; verify current platform policy. | Release owner | 2027-03-28 |
+| POL-009 | United States (FTC) | Children's Online Privacy Protection Rule (COPPA) for child-directed apps. | https://www.ftc.gov/legal-library/browse/rules/childrens-online-privacy-protection-rule-coppa | 2026-12-28 | No personal information collected from children without verifiable parental consent; analytics default off and PII-free; no behavioural advertising; verify current platform policy with counsel. | Privacy reviewer | 2027-03-28 |
+| POL-010 | European Union | GDPR lawful basis, consent, data-subject rights and children's data. | https://commission.europa.eu/law/law-topic/data-protection/reform/rules-business-and-organisations_en | 2026-12-28 | Consent default off, reject as easy as accept, withdrawal in Settings, no PII in logs; verify current platform policy with counsel. | Privacy reviewer | 2027-03-28 |
+| POL-011 | California | CCPA/CPRA consumer privacy rights. | https://oag.ca.gov/privacy/ccpa | 2026-12-28 | No sale/share of personal information; privacy disclosures in store listing and in-app; verify current platform policy with counsel. | Privacy reviewer | 2027-03-28 |
+| POL-012 | Desktop stores (Windows/macOS) | Store listing, age rating and privacy disclosure requirements. | https://learn.microsoft.com/windows/apps/publish/ | 2026-12-28 | Use the store's current rating questionnaire and privacy disclosure; no unverified claims; verify current platform policy at submission. | Release owner | 2027-03-28 |
+
+Rules:
+- One row per platform rule, limit, age rating, privacy rule, store asset requirement or portal constraint.
+- `Date checked` is the date the source was registered; live confirmation is tracked by `OQ-014` and must be completed before submission.
+- Use the conservative value where a limit or rule is uncertain; the consuming section says "verify current platform policy".
+- Owner and next review date are required; expired rows are re-checked before release.

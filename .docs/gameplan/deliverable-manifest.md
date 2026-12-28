@@ -1,0 +1,44 @@
+# Deliverable Manifest
+
+Preset: **Standard** (ASM-001) · Date: 2026-12-28 · Output root: `C:\Work\Game-dev\perfect-block-fit\.docs\gameplan\`
+Status: Gates 1–3/5 complete at design level; Gate 4 and Gate 6 recorded honestly as `HOLD` (`test-notes.md` §5–6; OQ-016).
+
+Status values: `Written` / `N/A — reason` / `Blocked`. Every delivered file exists and is non-empty.
+
+| ID | File | Purpose | Module | Status | Preset required | Owner | Dependencies | Acceptance criteria |
+|---|---|---|---|---|---|---|---|---|
+| DEL-001 | `GAME-DESIGN.md` | Complete master document, register snapshots, traceability summary, self-check | SKILL | Written | All | Claude | All written sections | Complete and consistent with owners |
+| DEL-002 | `PROGRESS.md` | Gate/batch checklist, next action, open counts | SKILL | Written | All | Claude | Registers | Current after every step |
+| DEL-003 | `profile.md` | Game Profile, classification axes, Experience Hypothesis, risks, smallest prototype | SKILL | Written | All | Claude | User brief, repo check | Gate 1 passes |
+| DEL-004 | `module-activation.md` | Module Activation Report (19 ACTIVE / 4 N/A / 0 BLOCKED) + Gate 2–3 note | SKILL | Written | All | Claude | classification-and-module-routing | Every module has status + reason |
+| DEL-005 | `reuse-register.csv` | Gate 2 reuse audit (24 rows: 3 REUSE/CONFIGURE org tooling, 21 NEW game components) | Reuse reference | Written | All | Claude | Org repo inspection, local workspace | Gate 2 passes; no component claimed without evidence |
+| DEL-006 | `mechanics.md` | Core loop, controls `CTRL-01..18`, rule matrix, Shift, objects `OBJ-001..022`, state machine, tutorial `TUT-001..012`, hints, mechanics `MECH-001..014` | Mechanics | Written | All | Claude | `profile.md`, ASM-007/008/009/010/022 | Mechanics criteria pass (design); prototype criteria `HOLD` |
+| DEL-007 | `reward-map.md` | 6-step colour combo + 20 reward rows `DM-001..020` | Game feel and reward | Written | All | Claude | reward-map template/schema, `mechanics.md` | Every row complete with timing, level, reduced motion |
+| DEL-008 | `ethics-audit.md` | Full `EQ-01`..`EQ-21` audit, 34 rows `ETH-001..034`, Thank You Test | Ethics | Written | All | Claude | All design sections | Standard full audit; design PASS, 0 open FIX; build re-audit `HOLD` |
+| DEL-009 | `test-notes.md` | 86 test cases, coverage map, device matrix, playtest protocol, placeholder map, Gate 4/Gate 6 `HOLD` | QA | Written | All | Claude | `registers/requirements.md` | Coverage per Standard; no test claimed executed |
+| DEL-010 | `screens-and-ui.md` | 19 screens `SCR-*`, flow/back rules, tokens with measured contrast, typography, layout matrix, components, asset summary, Unity scene/prefab plan | UI | Written | Standard/Full | Claude | `mechanics.md`, `art-assets.md` | UI criteria pass (design); layout tests `HOLD` |
+| DEL-011 | `levels.md` | 4 chapters, 24 sites `LVL-*`, difficulty curve, `fitboard-schema/1`, 8 full samples, pipeline | Level design | Written | If active (ACTIVE) | Claude | `mechanics.md`, ASM-005; DEC-019 | Standard sample count 5–10 → 8; data replay PASS |
+| DEL-012 | `narrative.md` | Premise, world rules, cast `CH-01..06`, 33 beats `STB-001..033` with exact text, mystery boxes, delivery/state rules | Narrative | Written | If active (ACTIVE) | Claude | User brief, ASM-011/012 | Narrative criteria pass |
+| DEL-013 | `economy.md` | Simpler progression plan: no currency, form/chapter/Album unlocks, whole-game table, anti-exploit, Day 1/7/30 views | Progression/economy | Written | If active (ACTIVE) | Claude | `levels.md`, `narrative.md` | Progression criteria pass; economy simulator `N/A — no currency` |
+| DEL-014 | `simulation.md` | System model | Simulation | N/A — socket/transform/shift rules are deterministic puzzle rules owned by `mechanics.md`; no autonomous systems, schedules or physics simulation | If active (NOT APPLICABLE) | — | — | — |
+| DEL-015 | `ai-procedural.md` | AI/generation spec | AI/procedural | N/A — all 24 sites handcrafted and replay-validated; no procedural generation, adaptive opponent or AI | If active (NOT APPLICABLE) | — | — | — |
+| DEL-016 | `art-assets.md` | Art direction, 2.5D look system, dimension/camera contract, asset contract summary (110 `AST-*`), budgets, placeholder policy | Art and asset pipeline | Written | Standard/Full | Claude | `profile.md`, ASM-015 | Art criteria pass (design); assets not yet produced |
+| DEL-017 | `animation-audio.md` | 71 `ANM-*`, 46 SFX bases/69 outputs, 14 `MUS-*`, 7 `HAP-*`, mixing/loudness, sound-off, reduced motion | Animation/Audio | Written | If active (ACTIVE) | Claude | `mechanics.md`, `art-assets.md` | Animation/audio criteria pass (design); build verification `HOLD` |
+| DEL-018 | `monetization.md` | Ads, IAP, live ops | Monetization | N/A — assumed premium one-off (ASM-003, OQ-003); no ads, IAP, subscriptions or live ops | If active (NOT APPLICABLE) | — | — | — |
+| DEL-019 | `retention.md` | Retention layers and guardrails | Retention | N/A — premium story adventure; no daily loop, streaks, events or notifications desired | If active (NOT APPLICABLE) | — | — | — |
+| DEL-020 | `technical-plan.md` | Unity 6000.3 LTS + URP 2D baseline, 20 systems + N/A adapters, save/migration, determinism, budgets, platforms, CI, cheats | Unity engineering | Written | Standard/Full | Claude | `mechanics.md`, unity-production-standards | Technical criteria pass (design); device/build verification `HOLD` |
+| DEL-021 | `accessibility-localization.md` | Measurable a11y rules (contrast, colour-blind, sound-off, reduced motion, 150 % text, flash, targets, keyboard/SR), English launch, key workflow | Accessibility | Written | Standard/Full | Claude | `references/ethics.md` rule 13 | A11y criteria pass (design); build tests `HOLD` |
+| DEL-022 | `analytics-privacy.md` | 25 consent-gated events `ANL-001..025`, funnels/KPIs, decision rules, technical health, experiment safeguards | Analytics | Written | Standard/Full if active (ACTIVE) | Claude | REQ-022, ethics rule 14 | Analytics criteria pass (design) |
+| DEL-023 | `release-legal.md` | Policy summary, MVP/cut/backlog, RACI, milestones, budget assumptions, store plan/copy/video/screenshots, soft launch, 90-day plan, privacy/data inventory, licence register `LIC-001..012`, IP/incident process | Release/Legal | Written | Standard/Full | Claude | ASM-002/004/014, all modules | Standard checklist complete; legal/IP live checks `HOLD` (OQ-013/014/017) |
+| DEL-024 | `asset-engine.md` | 199 generated prompt rows (110 visual + 6 animation sheets + 69 SFX variants + 14 music) + source-only tables (2 fonts, 65 procedural ANMs, 6 screenshots, 1 storyboard); coverage audit PASS | Asset prompts | Written (final deliverable) | All (mandatory) | Claude | All asset IDs | Coverage audit PASS; zero missing prompts |
+| DEL-025 | `registers/*` — `requirements.md` (30), `id-registry.md`, `assumptions.md` (22), `decision-log.md` (22), `open-questions.md` (17), `risk-register.md` (14), `policy-register.md` (12), `traceability.csv` (116 rows) | Requirements, IDs, assumptions, decisions, OQs, risks, policy, traceability | SKILL | Written | Per preset (Standard: core + families) | Claude | All sections | Current; IDs resolve; traceability validated |
+| DEL-026 | `deliverable-manifest.md` | This manifest | SKILL | Written | All | Claude | — | Every deliverable has status or `N/A — reason` |
+| DEL-027 | `data/levels.json` | Machine-readable site data (`fitboard-schema/1`, 24 sites, canonical solutions) | Level design (data) | Written / Tested (data) | Standard (sample data) | Claude | `levels.md` §3 | Valid per schema; `tools/verify_levels.py` PASS 24/24 (9 shift/finale) |
+| DEL-028 | `data/asset-register.csv` | Full asset contract rows (110 `AST-*`) with generation prompt and acceptance check | Art / Asset pipeline | Written | Standard/Full | Claude | `art-assets.md`, `asset-engine.md` | 110 rows; matches `AST-*` count and prompts |
+| DEL-029 | `tools/build_assets.py`, `tools/build_animation_audio.py`, `tools/build_traceability.py`, `tools/verify_levels.py`, `tools/validate_package.py` | Generation and validation scripts for the design package | Tooling | Written | All (package quality) | Claude | Python 3.10+ stdlib | Scripts run successfully; validate_package PASS |
+
+Rules:
+- Omitted deliverables are marked `N/A — reason`, never blank.
+- No empty placeholder files were created for future steps.
+- Additional files `data/levels.json`, `data/asset-register.csv` and `tools/*` are referenced by `levels.md`, `art-assets.md` and `asset-engine.md` and listed here.
+- **Build-level items not delivered (correctly):** Unity project/scenes/scripts, generated art/audio files, built app, test run logs, signed legal/IP clearances. These are `HOLD`/planned next actions in `PROGRESS.md`, not claimed as complete.
